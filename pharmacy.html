@@ -18,6 +18,7 @@
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/essentials.css?v=6">
   <style>
     .pharmacy-nav-active {
       color: var(--color-ink) !important;
@@ -193,10 +194,9 @@
     <div class="mobile-nav-backdrop" id="mobileNavBackdrop" aria-hidden="true"></div>
   </header>
 
-  <!-- Main Content: Pharmacy & Compounding Shop View -->
+  <!-- Main Content: Pharmacy & Compounding Storefront -->
   <main id="main-content">
-    
-    <!-- Pharmacy Hero Header Banner -->
+    <!-- Pharmacy Hero Header Banner (Original) -->
     <div class="pharmacy-hero-banner">
       <div class="nav-container essentials-hero-inner">
         <a href="index.html" class="back-to-home-btn" aria-label="Back to home page">
@@ -208,7 +208,7 @@
         </a>
         <h1 class="essentials-shop-title">Shop <em>AIRO Pharmacy &amp; Compounding</em></h1>
         <p class="essentials-shop-subtitle">Personalized bioidentical hormones, allergen-free suspensions, prescription refills, and clinical grade formulations crafted with microgram precision.</p>
-        
+
         <div class="pharmacy-hero-cta-row">
           <button type="button" class="btn btn-rx-upload consult-modal-trigger" data-speciality="Compounding Prescription">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -225,427 +225,40 @@
       </div>
     </div>
 
-    <!-- SHOP BY CLINICAL CATEGORY (Bubble Navigation) -->
-    <div class="nav-container essentials-categories-wrapper" style="margin-top: 36px;">
-      <div class="section-header">
-        <div>
-          <span class="hero-eyebrow" style="color: var(--color-muted); font-size: 11px; letter-spacing: 1.5px; display: block; margin-bottom: 6px;">PRECISION APOTHECARY</span>
-          <h2 class="section-title" style="font-size: 22px;">SHOP BY SPECIALTY</h2>
-        </div>
-        <button type="button" class="btn" id="allPharmacyCategoriesResetBtn">VIEW ALL SPECIALTIES ›</button>
-      </div>
-
-      <div class="categories-scroll-track" role="region" aria-label="Pharmacy Category List">
-        <!-- 1. Bioidenticals -->
-        <button class="category-item-pill pharmacy-cat-bubble" data-category="bioidenticals" aria-label="Category: Bioidenticals">
-          <div class="category-img-circle">
-            <img src="public/images/pharmacy/compounded_cream_pump.jpg" alt="Bioidentical Hormone Therapy" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Bioidenticals</span>
-        </button>
-
-        <!-- 2. Compounded Capsules -->
-        <button class="category-item-pill pharmacy-cat-bubble" data-category="compounded-capsules" aria-label="Category: Compounded Capsules">
-          <div class="category-img-circle">
-            <img src="public/images/pharmacy/compounded_capsules_bottle.jpg" alt="Custom Compounded Capsules" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Capsules &amp; Drops</span>
-        </button>
-
-        <!-- 3. Hair Health -->
-        <button class="category-item-pill pharmacy-cat-bubble" data-category="hair-health" aria-label="Category: Hair Health">
-          <div class="category-img-circle">
-            <img src="public/images/pharmacy/care_hairloss.png" alt="Hair Regrowth Trichology Solutions" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Hair Growth</span>
-        </button>
-
-        <!-- 4. Clinical Dermatology -->
-        <button class="category-item-pill pharmacy-cat-bubble" data-category="dermatology" aria-label="Category: Clinical Dermatology">
-          <div class="category-img-circle">
-            <img src="public/images/pharmacy/compounded_cream_pump.jpg" alt="Clinical Dermatology Topicals" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Dermatology</span>
-        </button>
-
-        <!-- 5. Metabolic & Weight -->
-        <button class="category-item-pill pharmacy-cat-bubble" data-category="metabolic-weight" aria-label="Category: Metabolic and Weight">
-          <div class="category-img-circle">
-            <img src="public/images/pharmacy/care_weightmanagement.png" alt="Metabolic and Weight Management" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Metabolic</span>
-        </button>
-
-        <!-- 6. Clinical Supplements -->
-        <button class="category-item-pill pharmacy-cat-bubble" data-category="clinical-supplements" aria-label="Category: Clinical Supplements">
-          <div class="category-img-circle">
-            <img src="public/images/pharmacy/wellbeing_nutrients.png" alt="Clinical Grade Nutrients and Supplements" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Supplements</span>
-        </button>
-
-        <!-- 7. Sleep & Calm -->
-        <button class="category-item-pill pharmacy-cat-bubble" data-category="sleep-calm" aria-label="Category: Sleep and Calm">
-          <div class="category-img-circle">
-            <img src="public/images/pharmacy/compounded_amber_dropper.jpg" alt="Restorative Sublingual Drops" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Sleep &amp; Calm</span>
-        </button>
-
-        <!-- 8. Vitality & Wellness -->
-        <button class="category-item-pill pharmacy-cat-bubble" data-category="vitality" aria-label="Category: Vitality and Wellness">
-          <div class="category-img-circle">
-            <img src="public/images/pharmacy/care_sexualhealth.png" alt="Vitality Flow Solutions" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Vitality</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Category Filter Pills Bar -->
-    <div class="essentials-filter-bar">
-      <div class="nav-container essentials-filter-inner">
-        <div class="essentials-pills-scroll" role="tablist" aria-label="Pharmacy Categories">
-          <button class="filter-pill pharmacy-filter-pill active" data-filter="all" role="tab" aria-selected="true">ALL MEDICINES</button>
-          <button class="filter-pill pharmacy-filter-pill" data-filter="bioidenticals" role="tab" aria-selected="false">BIOIDENTICAL HORMONES</button>
-          <button class="filter-pill pharmacy-filter-pill" data-filter="compounded-capsules" role="tab" aria-selected="false">CUSTOM CAPSULES &amp; DROPS</button>
-          <button class="filter-pill pharmacy-filter-pill" data-filter="hair-health" role="tab" aria-selected="false">HAIR HEALTH PROTOCOLS</button>
-          <button class="filter-pill pharmacy-filter-pill" data-filter="dermatology" role="tab" aria-selected="false">CLINICAL DERMATOLOGY</button>
-          <button class="filter-pill pharmacy-filter-pill" data-filter="metabolic-weight" role="tab" aria-selected="false">METABOLIC &amp; WEIGHT</button>
-          <button class="filter-pill pharmacy-filter-pill" data-filter="clinical-supplements" role="tab" aria-selected="false">CLINICAL GRADE VITAMINS</button>
-          <button class="filter-pill pharmacy-filter-pill" data-filter="sleep-calm" role="tab" aria-selected="false">SLEEP &amp; RESTORATION</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Collection Controls Bar: HIDE FILTERS & SORT BY -->
-    <div class="collection-controls-bar">
-      <div class="nav-container collection-controls-inner">
-        <!-- Left: Filter Toggle Button -->
-        <button id="togglePharmacyFilterSidebarBtn" class="control-bar-btn filter-toggle-btn" aria-expanded="true" aria-controls="pharmacyFilterSidebar">
-          <svg class="filter-funnel-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+    <!-- Search Bar Strip Under Hero -->
+    <div class="storefront-search-bar-strip">
+      <div class="nav-container storefront-search-bar-inner">
+        <div class="storefront-search-wrap">
+          <svg class="storefront-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <span id="pharmacyFilterToggleText">HIDE FILTERS</span>
-          <svg class="filter-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-            <path d="M1 5L5 1L9 5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </button>
-
-        <!-- Right: Sort By Dropdown -->
-        <div class="sort-by-dropdown-container">
-          <button id="pharmacySortByTriggerBtn" class="control-bar-btn sort-by-btn" aria-haspopup="listbox" aria-expanded="false">
-            <span id="pharmacyCurrentSortLabel">SORT BY</span>
-            <svg class="sort-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <path d="M1 1L5 5L9 1" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div id="pharmacySortByMenu" class="sort-dropdown-menu" role="listbox" style="display: none;">
-            <button class="sort-menu-item active" data-sort="featured" role="option" aria-selected="true">Featured Compounded</button>
-            <button class="sort-menu-item" data-sort="price-low-high" role="option" aria-selected="false">Price: Low to High</button>
-            <button class="sort-menu-item" data-sort="price-high-low" role="option" aria-selected="false">Price: High to Low</button>
-            <button class="sort-menu-item" data-sort="name-a-z" role="option" aria-selected="false">Alphabetical: A to Z</button>
-          </div>
+          <input type="search" id="pharmacyHeroSearch" class="storefront-search-input" placeholder="Search BHRT, omega-3, magnesium, Dolo, hair foam..." aria-label="Search pharmacy across specialties">
+          <button type="button" id="pharmacySearchClear" class="storefront-search-clear" aria-label="Clear search">&times;</button>
         </div>
+        <span class="storefront-eta-badge">⚡ Cold-chain delivery in 10–15 mins</span>
       </div>
     </div>
 
-    <!-- Catalog Layout with Collapsible Filter Sidebar and Product Grid -->
-    <div class="nav-container essentials-catalog-layout">
-      <!-- Left Filter Sidebar -->
-      <aside class="collection-filter-sidebar" id="pharmacyFilterSidebar" aria-label="Pharmacy Product Filters">
-        <!-- Accordion 1: Specialty Category -->
-        <div class="filter-accordion-group">
-          <button type="button" class="filter-accordion-header" aria-expanded="true" data-target="pharmacyFilterSpecialty">
-            <span class="filter-accordion-title">Specialty Category</span>
-            <svg class="filter-accordion-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M1 5L5 1L9 5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="filter-accordion-body" id="pharmacyFilterSpecialty">
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="category" value="bioidenticals">
-              <span class="filter-item-label">Bioidentical Hormones</span>
-              <span class="filter-item-count">(2)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="category" value="compounded-capsules">
-              <span class="filter-item-label">Compounded Capsules</span>
-              <span class="filter-item-count">(2)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="category" value="hair-health">
-              <span class="filter-item-label">Hair Regrowth Protocols</span>
-              <span class="filter-item-count">(1)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="category" value="dermatology">
-              <span class="filter-item-label">Clinical Dermatology</span>
-              <span class="filter-item-count">(1)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="category" value="metabolic-weight">
-              <span class="filter-item-label">Metabolic &amp; Weight</span>
-              <span class="filter-item-count">(1)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="category" value="clinical-supplements">
-              <span class="filter-item-label">Clinical Grade Vitamins</span>
-              <span class="filter-item-count">(4)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="category" value="sleep-calm">
-              <span class="filter-item-label">Sleep &amp; Restoration</span>
-              <span class="filter-item-count">(1)</span>
-            </label>
-          </div>
-        </div>
-
-        <!-- Accordion 2: Formulation Form -->
-        <div class="filter-accordion-group">
-          <button type="button" class="filter-accordion-header" aria-expanded="true" data-target="pharmacyFilterForm">
-            <span class="filter-accordion-title">Formulation Form</span>
-            <svg class="filter-accordion-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M1 5L5 1L9 5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="filter-accordion-body" id="pharmacyFilterForm">
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="form" value="topical-cream">
-              <span class="filter-item-label">Topical Pump &amp; Cream</span>
-              <span class="filter-item-count">(3)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="form" value="oral-capsule">
-              <span class="filter-item-label">Vegetarian Capsule</span>
-              <span class="filter-item-count">(6)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="form" value="sublingual-drops">
-              <span class="filter-item-label">Sublingual Liquid Drops</span>
-              <span class="filter-item-count">(3)</span>
-            </label>
-          </div>
-        </div>
-
-        <!-- Accordion 3: Quality Standard -->
-        <div class="filter-accordion-group">
-          <button type="button" class="filter-accordion-header" aria-expanded="true" data-target="pharmacyFilterStandard">
-            <span class="filter-accordion-title">Purity Standards</span>
-            <svg class="filter-accordion-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M1 5L5 1L9 5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="filter-accordion-body" id="pharmacyFilterStandard">
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="standard" value="allergen-free">
-              <span class="filter-item-label">100% Allergen-Free</span>
-              <span class="filter-item-count">(12)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="standard" value="dye-free">
-              <span class="filter-item-label">Synthetic Dye-Free</span>
-              <span class="filter-item-count">(12)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox pharmacy-chk" data-filter-type="standard" value="microgram-precision">
-              <span class="filter-item-label">Microgram Precision</span>
-              <span class="filter-item-count">(8)</span>
-            </label>
-          </div>
-        </div>
+    <!-- Storefront Shell: Sticky Left Specialties Sidebar + Right Specialty Shelves -->
+    <div class="nav-container storefront-shell">
+      <aside class="dept-sticky-sidebar" aria-label="Pharmacy Specialties">
+        <h2 class="dept-sidebar-heading">Departments</h2>
+        <ul class="dept-sidebar-list" id="pharmacySidebarList"></ul>
       </aside>
 
-      <!-- Right Main Products Grid -->
-      <div class="collection-products-area">
-        <div class="products-grid essentials-products-grid" id="pharmacyProductsGrid">
-          
-          <!-- Product 1: Bioidentical Progesterone & Estriol Cream -->
-          <article class="product-card" data-category="bioidenticals" data-form="topical-cream" data-standard="allergen-free microgram-precision" data-price="1450" data-name="Bioidentical Progesterone & Estriol Cream" data-product-id="ph-1">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/compounded_cream_pump.jpg" alt="Bioidentical Progesterone & Estriol Cream" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">50ml Metered Pump</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-1" data-name="Bioidentical Progesterone &amp; Estriol Cream" data-weight="50ml Pump" data-price="1450" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">BHRT POTENCY</span>
-              <h3 class="product-title">Bioidentical Progesterone &amp; Estriol Cream</h3>
-              <p class="product-benefit-blurb">Custom-compounded micronized bioidentical hormone suspension in hypoallergenic airless cream</p>
-              <span class="product-price">₹1,450</span>
-            </div>
-          </article>
-
-          <!-- Product 2: Custom Bioidentical DHEA & Pregnenolone Capsules -->
-          <article class="product-card" data-category="bioidenticals" data-form="oral-capsule" data-standard="allergen-free microgram-precision" data-price="1850" data-name="Custom Bioidentical DHEA & Pregnenolone" data-product-id="ph-2">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/compounded_capsules_bottle.jpg" alt="Custom Bioidentical DHEA and Pregnenolone" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">60 Veg Capsules</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-2" data-name="Bioidentical DHEA &amp; Pregnenolone" data-weight="60 Capsules" data-price="1850" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">MICROGRAM PRECISION</span>
-              <h3 class="product-title">Custom Bioidentical DHEA &amp; Pregnenolone</h3>
-              <p class="product-benefit-blurb">Allergen-free adrenal and neurosteroid balance tailored strictly to patient bloodwork</p>
-              <span class="product-price">₹1,850</span>
-            </div>
-          </article>
-
-          <!-- Product 3: Sublingual Melatonin & L-Theanine Dropper -->
-          <article class="product-card" data-category="sleep-calm" data-form="sublingual-drops" data-standard="allergen-free dye-free" data-price="890" data-name="Sublingual Melatonin & L-Theanine Dropper" data-product-id="ph-3">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/compounded_amber_dropper.jpg" alt="Sublingual Melatonin and L-Theanine Dropper" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">30ml Amber Bottle</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-3" data-name="Sublingual Melatonin &amp; L-Theanine Dropper" data-weight="30ml Dropper" data-price="890" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">FAST ABSORPTION</span>
-              <h3 class="product-title">Sublingual Melatonin &amp; L-Theanine Dropper</h3>
-              <p class="product-benefit-blurb">Rapid sublingual delivery for circadian rhythm reset and deep non-REM restorative sleep</p>
-              <span class="product-price">₹890</span>
-            </div>
-          </article>
-
-          <!-- Product 4: Custom Minoxidil & Finasteride Trichology Foam -->
-          <article class="product-card" data-category="hair-health" data-form="topical-cream" data-standard="allergen-free microgram-precision" data-price="1299" data-name="Minoxidil & Finasteride Trichology Foam" data-product-id="ph-4">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/care_hairloss.png" alt="Custom Minoxidil & Finasteride Trichology Foam" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">60ml Precision Foam</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-4" data-name="Minoxidil &amp; Finasteride Trichology Foam" data-weight="60ml Foam" data-price="1299" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">CLINICAL DERM</span>
-              <h3 class="product-title">Minoxidil &amp; Finasteride Trichology Foam</h3>
-              <p class="product-benefit-blurb">Dual-action follicle activator compounded with zero propylene glycol to eliminate scalp itch</p>
-              <span class="product-price">₹1,299</span>
-            </div>
-          </article>
-
-          <!-- Product 5: Clinical Methylated Multivitamin & CoQ10 Complex -->
-          <article class="product-card" data-category="clinical-supplements" data-form="oral-capsule" data-standard="allergen-free dye-free" data-price="1650" data-name="Clinical Methylated Multivitamin & CoQ10" data-product-id="ph-5">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/wellbeing_nutrients.png" alt="Clinical Methylated Multivitamin and CoQ10" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">90 Active Capsules</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-5" data-name="Methylated Multivitamin &amp; CoQ10" data-weight="90 Capsules" data-price="1650" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">BIOAVAILABLE</span>
-              <h3 class="product-title">Clinical Methylated Multivitamin &amp; CoQ10</h3>
-              <p class="product-benefit-blurb">Active L-5-MTHF folate, methylcobalamin, and pure Kaneka CoQ10 for cellular mitochondria</p>
-              <span class="product-price">₹1,650</span>
-            </div>
-          </article>
-
-          <!-- Product 6: High-Potency Omega-3 Triglyceride EPA/DHA -->
-          <article class="product-card" data-category="clinical-supplements" data-form="oral-capsule" data-standard="allergen-free dye-free" data-price="1420" data-name="Pure Triglyceride Omega-3 EPA/DHA" data-product-id="ph-6">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/wellbeing_omega3.png" alt="Pure Triglyceride Omega-3 EPA and DHA" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">120 Softgels</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-6" data-name="Pure Triglyceride Omega-3 EPA/DHA" data-weight="120 Softgels" data-price="1420" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">IFOS 5-STAR</span>
-              <h3 class="product-title">Pure Triglyceride Omega-3 EPA/DHA</h3>
-              <p class="product-benefit-blurb">2,400mg total Omega-3s with verified zero heavy metals and low oxidation TOTOX score</p>
-              <span class="product-price">₹1,420</span>
-            </div>
-          </article>
-
-          <!-- Product 7: Chelated Magnesium Bisglycinate & Malate -->
-          <article class="product-card" data-category="clinical-supplements" data-form="oral-capsule" data-standard="allergen-free dye-free" data-price="980" data-name="Chelated Magnesium Bisglycinate & Malate" data-product-id="ph-7">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/wellbeing_magnesium.png" alt="Chelated Magnesium Bisglycinate & Malate" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">90 TRAACS Capsules</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-7" data-name="Chelated Magnesium Bisglycinate &amp; Malate" data-weight="90 Capsules" data-price="980" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">NEURO-CALM</span>
-              <h3 class="product-title">Chelated Magnesium Bisglycinate &amp; Malate</h3>
-              <p class="product-benefit-blurb">Gentle on the stomach mineral complex for muscle tension release and nervous system calm</p>
-              <span class="product-price">₹980</span>
-            </div>
-          </article>
-
-          <!-- Product 8: Clinical Liposomal Vitamin D3 + K2 (MK-7) Drops -->
-          <article class="product-card" data-category="clinical-supplements" data-form="sublingual-drops" data-standard="allergen-free dye-free" data-price="1150" data-name="Liposomal Vitamin D3 + K2 (MK-7) Drops" data-product-id="ph-8">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/wellbeing_vitamind3.png" alt="Liposomal Vitamin D3 and K2 Drops" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">30ml Coconut MCT</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-8" data-name="Liposomal Vitamin D3 + K2 Drops" data-weight="30ml Dropper" data-price="1150" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">IMMUNE MATRIX</span>
-              <h3 class="product-title">Liposomal Vitamin D3 + K2 (MK-7) Drops</h3>
-              <p class="product-benefit-blurb">5,000 IU cholecalciferol with MenaQ7 K2 in organic MCT oil for optimal calcium balance</p>
-              <span class="product-price">₹1,150</span>
-            </div>
-          </article>
-
-          <!-- Product 9: Metabolic GLP-1 Support Berberine Phytosome -->
-          <article class="product-card" data-category="metabolic-weight" data-form="oral-capsule" data-standard="allergen-free microgram-precision" data-price="1580" data-name="Metabolic Berberine Phytosome Complex" data-product-id="ph-9">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/care_weightmanagement.png" alt="Metabolic Berberine Phytosome Complex" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">60 Delayed Capsules</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-9" data-name="Metabolic Berberine Phytosome" data-weight="60 Capsules" data-price="1580" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">GLP-1 SUPPORT</span>
-              <h3 class="product-title">Metabolic Berberine Phytosome Complex</h3>
-              <p class="product-benefit-blurb">Phytosome-enhanced berberine with chromium picolinate for post-prandial glycemic stability</p>
-              <span class="product-price">₹1,580</span>
-            </div>
-          </article>
-
-          <!-- Product 10: Compounded Tretinoin + Niacinamide + Azelaic Acid -->
-          <article class="product-card" data-category="dermatology" data-form="topical-cream" data-standard="allergen-free microgram-precision" data-price="1750" data-name="Custom Tretinoin & Azelaic Acid Derm Cream" data-product-id="ph-10">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/compounded_cream_pump.jpg" alt="Custom Tretinoin and Azelaic Acid Derm Cream" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">30g Airless Pump</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-10" data-name="Tretinoin &amp; Azelaic Acid Derm Cream" data-weight="30g Pump" data-price="1750" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">Rx COMPOUND</span>
-              <h3 class="product-title">Custom Tretinoin &amp; Azelaic Acid Derm Cream</h3>
-              <p class="product-benefit-blurb">Triple-action compound for clear skin texture, cellular renewal, and collagen synthesis</p>
-              <span class="product-price">₹1,750</span>
-            </div>
-          </article>
-
-          <!-- Product 11: Clinical Nitric Oxide & L-Citrulline Powder -->
-          <article class="product-card" data-category="vitality" data-form="oral-capsule" data-standard="allergen-free dye-free" data-price="1690" data-name="Clinical Nitric Oxide Precursor Complex" data-product-id="ph-11">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/care_sexualhealth.png" alt="Clinical Nitric Oxide Precursor Complex" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">300g Micronized Powder</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-11" data-name="Clinical Nitric Oxide Precursor" data-weight="300g Powder" data-price="1690" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">ENDOTHELIAL FLOW</span>
-              <h3 class="product-title">Clinical Nitric Oxide Precursor Complex</h3>
-              <p class="product-benefit-blurb">Pharmaceutical fermented L-citrulline and maritime pine bark for cardiovascular vitality</p>
-              <span class="product-price">₹1,690</span>
-            </div>
-          </article>
-
-          <!-- Product 12: Allergen-Free Pediatric Liquid Suspension -->
-          <article class="product-card" data-category="compounded-capsules" data-form="sublingual-drops" data-standard="allergen-free dye-free microgram-precision" data-price="920" data-name="Allergen-Free Pediatric Oral Suspension" data-product-id="ph-12">
-            <div class="product-img-wrapper">
-              <img src="public/images/pharmacy/compounded_amber_dropper.jpg" alt="Allergen-Free Pediatric Oral Suspension" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">100ml Glass Bottle</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="ph-12" data-name="Allergen-Free Pediatric Suspension" data-weight="100ml Bottle" data-price="920" aria-label="Add to cart">+ ADD TO CART</button>
-            </div>
-            <div class="product-info">
-              <span class="pharmacy-badge-tag">DYE &amp; SUGAR FREE</span>
-              <h3 class="product-title">Allergen-Free Pediatric Oral Suspension</h3>
-              <p class="product-benefit-blurb">Custom-compounded natural berry suspension without artificial sweeteners, dyes or parabens</p>
-              <span class="product-price">₹920</span>
-            </div>
-          </article>
-
+      <!-- Pharmacy Specialty Shelves -->
+      <div class="storefront-departments-main" id="pharmacyDepartmentsMain">
+        <div class="dept-filter-banner" id="pharmacyFilterBanner">
+          <span class="dept-filter-banner-text" id="pharmacyFilterBannerText">Viewing Specialty</span>
+          <button type="button" class="dept-back-all-btn" id="pharmacyBackToAllBtn">← All Specialties</button>
         </div>
 
-        <!-- Empty State Container -->
-        <div id="noPharmacyProductsFoundMsg" style="display: none; grid-column: 1 / -1; text-align: center; padding: 60px 20px;">
-          <p style="font-family: var(--font-medium); font-size: 16px; color: var(--color-muted);">No pharmacy products found matching these filters.</p>
-          <button type="button" class="btn" style="margin-top: 14px;" id="resetPharmacyFilterEmptyBtn">RESET ALL FILTERS</button>
+        <!-- Specialty shelves are rendered here dynamically by js/pharmacy.js -->
+
+        <div class="essentials-empty-state" id="pharmacyEmptyState">
+          <p style="font-size: 16px; font-weight: 600; color: #374151; margin-bottom: 12px;">No pharmacy products found matching your search.</p>
+          <button type="button" class="dept-back-all-btn" id="pharmacyEmptyResetBtn">Reset Search &amp; Show All Specialties</button>
         </div>
       </div>
     </div>
@@ -958,5 +571,6 @@
       }
     });
   </script>
+  <script src="js/pharmacy.js?v=4"></script>
 </body>
 </html>

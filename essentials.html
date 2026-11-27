@@ -18,6 +18,7 @@
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/essentials.css?v=9">
 </head>
 <body class="essentials-standalone-body">
 
@@ -134,7 +135,7 @@
   </header>
 
   <main>
-    <!-- Forest Green Hero Header Banner -->
+    <!-- Forest Green Hero Header Banner (Original) -->
     <div class="essentials-hero-banner">
       <div class="nav-container essentials-hero-inner">
         <a href="index.html" class="back-to-home-btn" id="backToHomeBtn" aria-label="Back to home page">
@@ -149,433 +150,53 @@
       </div>
     </div>
 
-    <!-- SHOP BY CATEGORY SECTION -->
-    <div class="nav-container essentials-categories-wrapper">
-      <div class="section-header">
-        <div>
-          <span class="hero-eyebrow" style="color: var(--color-muted); font-size: 11px; letter-spacing: 1.5px; display: block; margin-bottom: 6px;">CURATED AISLES</span>
-          <h2 class="section-title" id="shopByCategoryHeading" style="font-size: 22px;">SHOP BY CATEGORY</h2>
-        </div>
-        <button type="button" class="btn" id="allCategoriesResetBtn">VIEW ALL CATEGORIES ›</button>
-      </div>
-
-      <div class="categories-scroll-track" role="region" aria-label="Category List">
-        <!-- 1. Fruits & vegetables -->
-        <button class="category-item-pill" data-category="fruits-vegetables" aria-label="Category: Fruits and vegetables">
-          <div class="category-img-circle">
-            <img src="public/categories/cat_veg.jpg" alt="AIRO Fresh organic fruits and vegetables" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Fruits &amp; vegetables</span>
-        </button>
-
-        <!-- 2. Dairy & eggs -->
-        <button class="category-item-pill" data-category="dairy-eggs" aria-label="Category: Dairy and eggs">
-          <div class="category-img-circle">
-            <img src="public/categories/cat_dairy.jpg" alt="AIRO Fresh chilled dairy and organic eggs" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Dairy &amp; eggs</span>
-        </button>
-
-        <!-- 3. Beverages -->
-        <button class="category-item-pill" data-category="beverages" aria-label="Category: Beverages">
-          <div class="category-img-circle">
-            <img src="public/categories/cat_beverages.jpg" alt="AIRO Cold-pressed wellness juices and drinks" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Beverages</span>
-        </button>
-
-        <!-- 4. Staples -->
-        <button class="category-item-pill" data-category="staples" aria-label="Category: Staples">
-          <div class="category-img-circle">
-            <img src="public/categories/cat_staples.jpg" alt="AIRO Organic grains, flours, and kitchen staples" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Staples</span>
-        </button>
-
-        <!-- 5. Snacks -->
-        <button class="category-item-pill" data-category="snacks" aria-label="Category: Snacks">
-          <div class="category-img-circle">
-            <img src="public/categories/cat_snacks.jpg" alt="AIRO Clean wholesome snacks and roasted nuts" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Snacks</span>
-        </button>
-
-        <!-- 6. Personal care -->
-        <button class="category-item-pill" data-category="personal-care" aria-label="Category: Personal care">
-          <div class="category-img-circle">
-            <img src="public/categories/cat_personal.jpg" alt="AIRO Clean personal care and gentle skincare" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Personal care</span>
-        </button>
-
-        <!-- 7. Home care -->
-        <button class="category-item-pill" data-category="home-care" aria-label="Category: Home care">
-          <div class="category-img-circle">
-            <img src="public/categories/cat_home.jpg" alt="AIRO Non-toxic eco-friendly home care products" loading="lazy" width="70" height="70">
-          </div>
-          <span class="category-name">Home care</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Category Filter Pills Bar -->
-    <div class="essentials-filter-bar">
-      <div class="nav-container essentials-pills-scroll">
-        <button type="button" class="filter-pill active" data-filter="all">ALL</button>
-        <button type="button" class="filter-pill" data-filter="produce">Organic Produce</button>
-        <button type="button" class="filter-pill" data-filter="dairy">Dairy &amp; Eggs</button>
-        <button type="button" class="filter-pill" data-filter="juices">Cold-Pressed</button>
-        <button type="button" class="filter-pill" data-filter="staples">Clean Staples</button>
-        <button type="button" class="filter-pill" data-filter="snacks">Healthy Snacks</button>
-      </div>
-    </div>
-
-    <!-- Collection Controls Bar: HIDE FILTERS & SORT BY -->
-    <div class="collection-controls-bar">
-      <div class="nav-container collection-controls-inner">
-        <!-- Left: Filter Toggle Button -->
-        <button id="toggleFilterSidebarBtn" class="control-bar-btn filter-toggle-btn" aria-expanded="true" aria-controls="filterSidebar">
-          <svg class="filter-funnel-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+    <!-- Search Bar Strip Under Hero -->
+    <div class="storefront-search-bar-strip">
+      <div class="nav-container storefront-search-bar-inner">
+        <div class="storefront-search-wrap">
+          <svg class="storefront-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <span id="filterToggleText">HIDE FILTERS</span>
-          <svg class="filter-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-            <path d="M1 5L5 1L9 5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </button>
-
-        <!-- Right: Sort By Dropdown -->
-        <div class="sort-by-dropdown-container">
-          <button id="sortByTriggerBtn" class="control-bar-btn sort-by-btn" aria-haspopup="listbox" aria-expanded="false">
-            <span id="currentSortLabel">SORT BY</span>
-            <svg class="sort-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <path d="M1 1L5 5L9 1" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div id="sortByMenu" class="sort-dropdown-menu" role="listbox" style="display: none;">
-            <button class="sort-menu-item active" data-sort="featured" role="option" aria-selected="true">Featured Products</button>
-            <button class="sort-menu-item" data-sort="price-low-high" role="option" aria-selected="false">Price: Low to High</button>
-            <button class="sort-menu-item" data-sort="price-high-low" role="option" aria-selected="false">Price: High to Low</button>
-            <button class="sort-menu-item" data-sort="name-a-z" role="option" aria-selected="false">Alphabetical: A to Z</button>
-          </div>
+          <input type="search" id="essentialsHeroSearch" class="storefront-search-input" placeholder="Search milk, bread, chips, cola, atta, fruits..." aria-label="Search essentials across departments">
+          <button type="button" id="essentialsSearchClear" class="storefront-search-clear" aria-label="Clear search">&times;</button>
         </div>
+        <span class="storefront-eta-badge">⚡ Delivery in 8–12 mins</span>
       </div>
     </div>
 
-    <!-- Catalog Layout with Collapsible Filter Sidebar and Product Grid -->
-    <div class="nav-container essentials-catalog-layout">
-      <!-- Left Filter Sidebar -->
-      <aside class="collection-filter-sidebar" id="filterSidebar" aria-label="Essentials Product Filters">
-        <!-- Accordion 1: Grocery Category -->
-        <div class="filter-accordion-group">
-          <button type="button" class="filter-accordion-header" aria-expanded="true" data-target="filterCategory">
-            <span class="filter-accordion-title">Category</span>
-            <svg class="filter-accordion-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M1 5L5 1L9 5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="filter-accordion-body" id="filterCategory">
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="category" value="produce">
-              <span class="filter-item-label">Fresh Organic Produce</span>
-              <span class="filter-item-count">(12)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="category" value="dairy">
-              <span class="filter-item-label">Dairy &amp; Farm Eggs</span>
-              <span class="filter-item-count">(8)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="category" value="bakery">
-              <span class="filter-item-label">Artisan Bakery</span>
-              <span class="filter-item-count">(6)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="category" value="staples">
-              <span class="filter-item-label">Clean Kitchen Staples</span>
-              <span class="filter-item-count">(14)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="category" value="snacks">
-              <span class="filter-item-label">Wholesome Snacks</span>
-              <span class="filter-item-count">(10)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="category" value="beverages">
-              <span class="filter-item-label">Cold-Pressed Juices</span>
-              <span class="filter-item-count">(7)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="category" value="personal-care">
-              <span class="filter-item-label">Clean Personal Care</span>
-              <span class="filter-item-count">(5)</span>
-            </label>
-          </div>
-        </div>
-
-        <!-- Accordion 2: Price Range -->
-        <div class="filter-accordion-group">
-          <button type="button" class="filter-accordion-header" aria-expanded="true" data-target="filterPrice">
-            <span class="filter-accordion-title">Price Range</span>
-            <svg class="filter-accordion-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M1 5L5 1L9 5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="filter-accordion-body" id="filterPrice">
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="price" value="under-100">
-              <span class="filter-item-label">Under ₹100</span>
-              <span class="filter-item-count">(9)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="price" value="100-250">
-              <span class="filter-item-label">₹100 to ₹250</span>
-              <span class="filter-item-count">(22)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="price" value="250-500">
-              <span class="filter-item-label">₹250 to ₹500</span>
-              <span class="filter-item-count">(16)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="price" value="above-500">
-              <span class="filter-item-label">Above ₹500</span>
-              <span class="filter-item-count">(8)</span>
-            </label>
-          </div>
-        </div>
-
-        <!-- Accordion 3: Dietary & Certification -->
-        <div class="filter-accordion-group">
-          <button type="button" class="filter-accordion-header" aria-expanded="true" data-target="filterDiet">
-            <span class="filter-accordion-title">Dietary &amp; Purity</span>
-            <svg class="filter-accordion-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M1 5L5 1L9 5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="filter-accordion-body" id="filterDiet">
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="diet" value="organic">
-              <span class="filter-item-label">100% Certified Organic</span>
-              <span class="filter-item-count">(35)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="diet" value="pesticide-free">
-              <span class="filter-item-label">Zero Pesticide Guarantee</span>
-              <span class="filter-item-count">(42)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="diet" value="gluten-free">
-              <span class="filter-item-label">Gluten-Free</span>
-              <span class="filter-item-count">(18)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="diet" value="vegan">
-              <span class="filter-item-label">Plant-Based / Vegan</span>
-              <span class="filter-item-count">(24)</span>
-            </label>
-            <label class="filter-checkbox-item">
-              <input type="checkbox" class="custom-checkbox" data-filter-type="diet" value="raw-coldpressed">
-              <span class="filter-item-label">Raw &amp; Cold-Pressed</span>
-              <span class="filter-item-count">(11)</span>
-            </label>
-          </div>
-        </div>
+    <!-- Storefront Shell: Sticky Left Departments Sidebar + Right Department Shelves -->
+    <div class="nav-container storefront-shell">
+      <aside class="dept-sticky-sidebar" aria-label="Departments">
+        <h2 class="dept-sidebar-heading">Departments</h2>
+        <ul class="dept-sidebar-list" id="deptSidebarList"></ul>
       </aside>
 
-      <!-- Right Main Products Grid -->
-      <div class="collection-products-area">
-        <div class="active-filters-chips-bar" id="activeFiltersChipsBar" style="display: none;"></div>
-        <div class="products-grid essentials-products-grid" id="essentialsCatalogGrid">
-          
-          <!-- Product 1: Hydroponic Baby Spinach -->
-          <article class="product-card" data-category="produce" data-diet="organic pesticide-free vegan gluten-free" data-price="95" data-name="Hydroponic Baby Spinach" data-product-id="es-1">
-            <div class="product-img-wrapper">
-              <img src="public/curated/prod_spinach.jpg" alt="AIRO Fresh Hydroponic Baby Spinach" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">250g</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-1" data-name="Hydroponic Baby Spinach" data-weight="250g" data-price="95" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">100% ORGANIC</span>
-              <h3 class="product-title">Hydroponic Baby Spinach</h3>
-              <p class="product-benefit-blurb">Soil-free indoor cultured tender spinach leaves, zero pesticide trace</p>
-              <span class="product-price">₹95</span>
-            </div>
-          </article>
+      <!-- Department Shelves / Aisles -->
+      <div class="storefront-departments-main" id="storefrontDepartmentsMain">
+        <div class="dept-filter-banner" id="deptFilterBanner">
+          <span class="dept-filter-banner-text" id="deptFilterBannerText">Viewing Department</span>
+          <button type="button" class="dept-back-all-btn" id="backToAllDeptsBtn">← All Departments</button>
+        </div>
 
-          <!-- Product 2: Vedic A2 Cow Milk -->
-          <article class="product-card" data-category="dairy" data-diet="organic" data-price="130" data-name="Vedic A2 Whole Milk" data-product-id="es-2">
-            <div class="product-img-wrapper">
-              <img src="public/curated/prod_milk.jpg" alt="Pure Vedic A2 Gir Cow Milk" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">1000ml</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-2" data-name="Vedic A2 Whole Milk" data-weight="1L" data-price="130" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">A2 GIR COW</span>
-              <h3 class="product-title">Vedic A2 Whole Milk</h3>
-              <p class="product-benefit-blurb">Grass-fed raw chilled cow milk bottled within 3 hours of morning milking</p>
-              <span class="product-price">₹130</span>
-            </div>
-          </article>
+        <!-- Shoppable Recipes for Hyderabad (Foodtown-Style) -->
+        <section class="shoppable-recipes-section" id="shoppableRecipesMount" aria-label="Shoppable Recipes for Hyderabad"></section>
 
-          <!-- Product 3: Raw Glow Cleanse Juice -->
-          <article class="product-card" data-category="beverages" data-diet="organic pesticide-free vegan raw-coldpressed" data-price="210" data-name="Raw Glow Cleanse Juice" data-product-id="es-3">
-            <div class="product-img-wrapper">
-              <img src="public/images/drink-airo-showcase.jpg" alt="AIRO Raw Glow Cleanse Cold-Pressed Juice" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">350ml</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-3" data-name="Raw Glow Cleanse Juice" data-weight="350ml" data-price="210" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">COLD-PRESSED</span>
-              <h3 class="product-title">Raw Glow Cleanse Juice</h3>
-              <p class="product-benefit-blurb">Hydraulic pressed green apple, celery, cucumber, kale &amp; ginger</p>
-              <span class="product-price">₹210</span>
-            </div>
-          </article>
+        <!-- Department shelves are rendered here dynamically by js/essentials.js -->
 
-          <!-- Product 4: Single-Estate Himalayan Honey -->
-          <article class="product-card" data-category="staples" data-diet="organic raw-coldpressed" data-price="380" data-name="Raw Himalayan White Honey" data-product-id="es-4">
-            <div class="product-img-wrapper">
-              <img src="public/curated/prod_bread.jpg" alt="Artisan Sourdough & Honey" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">400g</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-4" data-name="Raw Himalayan White Honey" data-weight="400g" data-price="380" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">RAW &amp; UNFILTERED</span>
-              <h3 class="product-title">Raw Himalayan White Honey</h3>
-              <p class="product-benefit-blurb">High-altitude floral nectar unheated and packed with live beneficial enzymes</p>
-              <span class="product-price">₹380</span>
-            </div>
-          </article>
-
-          <!-- Product 5: Vine Cherry Tomatoes -->
-          <article class="product-card" data-category="produce" data-diet="organic pesticide-free vegan" data-price="140" data-name="Sweet Vine Cherry Tomatoes" data-product-id="es-5">
-            <div class="product-img-wrapper">
-              <img src="public/curated/prod_tomatoes.jpg" alt="AIRO Heritage Sweet Vine Cherry Tomatoes" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">250g</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-5" data-name="Sweet Vine Cherry Tomatoes" data-weight="250g" data-price="140" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">VINE-RIPENED</span>
-              <h3 class="product-title">Sweet Vine Cherry Tomatoes</h3>
-              <p class="product-benefit-blurb">Harvested red on vine for maximum lycopene and rich natural sugars</p>
-              <span class="product-price">₹140</span>
-            </div>
-          </article>
-
-          <!-- Product 6: Farm Fresh Organic Eggs -->
-          <article class="product-card" data-category="dairy" data-diet="organic gluten-free" data-price="190" data-name="Farm Free-Range Organic Eggs" data-product-id="es-6">
-            <div class="product-img-wrapper">
-              <img src="public/curated/prod_eggs.jpg" alt="Pasture Raised Free Range Organic Eggs" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">Pack of 6</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-6" data-name="Farm Free-Range Organic Eggs" data-weight="6 pcs" data-price="190" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">PASTURE RAISED</span>
-              <h3 class="product-title">Farm Free-Range Organic Eggs</h3>
-              <p class="product-benefit-blurb">Golden yolk farm eggs from free-range hens fed organic grain and fresh grass</p>
-              <span class="product-price">₹190</span>
-            </div>
-          </article>
-
-          <!-- Product 7: Cold-Pressed Olive Oil -->
-          <article class="product-card" data-category="staples" data-diet="organic vegan gluten-free raw-coldpressed" data-price="240" data-name="Extra Virgin Olive Oil" data-product-id="es-7">
-            <div class="product-img-wrapper">
-              <img src="public/curated/prod_oil.jpg" alt="First Cold Pressed Extra Virgin Olive Oil" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">500ml</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-7" data-name="Extra Virgin Olive Oil" data-weight="500ml" data-price="240" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">ESTATE PRESSED</span>
-              <h3 class="product-title">Extra Virgin Olive Oil</h3>
-              <p class="product-benefit-blurb">First cold mechanical pressing from Koroneiki olives, high polyphenol</p>
-              <span class="product-price">₹240</span>
-            </div>
-          </article>
-
-          <!-- Product 8: Chlorophyll Green Shield -->
-          <article class="product-card" data-category="beverages" data-diet="organic pesticide-free vegan raw-coldpressed" data-price="220" data-name="Chlorophyll Green Shield" data-product-id="es-8">
-            <div class="product-img-wrapper">
-              <img src="public/categories/cat_beverages.jpg" alt="Pure Chlorophyll Green Shield Juice" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">350ml</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-8" data-name="Chlorophyll Green Shield" data-weight="350ml" data-price="220" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">DETOX FORMULA</span>
-              <h3 class="product-title">Chlorophyll Green Shield</h3>
-              <p class="product-benefit-blurb">Concentrated dark greens, spirulina infusion and lemon cold extract</p>
-              <span class="product-price">₹220</span>
-            </div>
-          </article>
-
-          <!-- Product 9: Ratnagiri Alphonso Mangoes -->
-          <article class="product-card" data-category="produce" data-diet="organic pesticide-free vegan" data-price="350" data-name="Ratnagiri Alphonso Mangoes" data-product-id="es-9">
-            <div class="product-img-wrapper">
-              <img src="public/curated/prod_mangoes.jpg" alt="Certified Organic Ratnagiri Alphonso Mangoes" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">1kg Box</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-9" data-name="Ratnagiri Alphonso Mangoes" data-weight="1kg" data-price="350" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">GI TAG CERTIFIED</span>
-              <h3 class="product-title">Ratnagiri Alphonso Mangoes</h3>
-              <p class="product-benefit-blurb">Naturally tree-ripened sweet golden mangoes without carbide or ripening agents</p>
-              <span class="product-price">₹350</span>
-            </div>
-          </article>
-
-          <!-- Product 10: Hass Avocados -->
-          <article class="product-card" data-category="produce" data-diet="organic pesticide-free vegan gluten-free" data-price="195" data-name="Organic Hass Avocados" data-product-id="es-10">
-            <div class="product-img-wrapper">
-              <img src="public/categories/cat_veg.jpg" alt="Organic Hass Avocados pack of two" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">2 pcs</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-10" data-name="Hass Avocados (Pack of 2)" data-weight="2 pcs" data-price="195" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">CREAMY RIPE</span>
-              <h3 class="product-title">Organic Hass Avocados</h3>
-              <p class="product-benefit-blurb">High healthy monounsaturated fat buttery flesh, tree-ripened perfection</p>
-              <span class="product-price">₹195</span>
-            </div>
-          </article>
-
-          <!-- Product 11: Seedless Black Grapes -->
-          <article class="product-card" data-category="produce" data-diet="organic pesticide-free vegan" data-price="160" data-name="Organic Black Seedless Grapes" data-product-id="es-11">
-            <div class="product-img-wrapper">
-              <img src="public/curated/prod_grapes.jpg" alt="Sweet Crisp Organic Black Seedless Grapes" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">500g</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-11" data-name="Black Seedless Grapes" data-weight="500g" data-price="160" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">ANTIOXIDANT BOOST</span>
-              <h3 class="product-title">Black Seedless Grapes</h3>
-              <p class="product-benefit-blurb">Deep purple antioxidant-dense crisp grapes with zero synthetic residue</p>
-              <span class="product-price">₹160</span>
-            </div>
-          </article>
-
-          <!-- Product 12: Calendula Baby Lotion -->
-          <article class="product-card" data-category="personal-care" data-diet="organic vegan" data-price="425" data-name="Calendula Gentle Baby Lotion" data-product-id="es-12">
-            <div class="product-img-wrapper">
-              <img src="public/categories/cat_baby.jpg" alt="Calendula Gentle Baby Lotion" loading="lazy" width="300" height="300">
-              <span class="product-weight-badge">200ml</span>
-              <button class="add-to-cart-btn product-quick-add" data-id="es-12" data-name="Calendula Baby Lotion" data-weight="200ml" data-price="425" aria-label="Add to bag">+ ADD TO BAG</button>
-            </div>
-            <div class="product-info">
-              <span class="product-cert-tag">PEDIATRIC SAFE</span>
-              <h3 class="product-title">Calendula Baby Lotion</h3>
-              <p class="product-benefit-blurb">Organic biodynamic calendula and unrefined shea butter, fragrance-free</p>
-              <span class="product-price">₹425</span>
-            </div>
-          </article>
-
-          <!-- Empty State Container -->
-          <div id="noProductsFoundMsg" style="display: none; grid-column: 1 / -1; text-align: center; padding: 60px 20px;">
-            <p style="font-family: var(--font-medium); font-size: 16px; color: var(--color-muted);">No products found matching these filters.</p>
-            <button type="button" class="btn" style="margin-top: 14px;" id="resetFilterEmptyBtn">RESET ALL FILTERS</button>
-          </div>
+        <div class="essentials-empty-state" id="essentialsEmptyState">
+          <p style="font-size: 16px; font-weight: 600; color: #374151; margin-bottom: 12px;">No products found matching your search.</p>
+          <button type="button" class="dept-back-all-btn" id="essentialsEmptyResetBtn">Reset Search &amp; Show All Departments</button>
         </div>
       </div>
     </div>
+    <!-- Dedicated Foodtown-Style Recipe Detail Page View (shown when a recipe is clicked) -->
+    <section class="nav-container ft-recipe-page-view" id="recipeDetailPageView" aria-label="Recipe Details" style="display: none;">
+      <div class="ft-recipe-topbar">
+        <button type="button" class="dept-back-all-btn" id="backFromRecipePageBtn">← Back to Essentials &amp; Recipes</button>
+      </div>
+      <div class="ft-recipe-page-card" id="recipeDetailModalBody"></div>
+    </section>
   </main>
 
   <!-- Site Footer -->
@@ -741,10 +362,23 @@
     </div>
   </div>
 
+  <!-- Recipe Detail Modal (Shoppable Ingredients) -->
+  <div class="modal-overlay" id="recipeDetailModal" role="dialog" aria-modal="true" aria-label="Shoppable Recipe Details" aria-hidden="true" style="display: none;">
+    <div class="modal-card recipe-modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title">Shoppable Recipe</h3>
+        <button class="modal-close" id="closeRecipeModalBtn" aria-label="Close recipe modal">&times;</button>
+      </div>
+      <div id="recipeDetailModalBody"></div>
+    </div>
+  </div>
+
   <!-- Toast Notification Container -->
   <div class="toast-container" id="toastContainer" aria-live="polite"></div>
 
   <!-- Application Logic -->
   <script src="js/app.js"></script>
+  <script src="js/essentials.js?v=4"></script>
+  <script src="js/recipes.js?v=3"></script>
 </body>
 </html>
