@@ -1159,13 +1159,92 @@
   .ft-recipe-hero,
   .ft-bottom-two-col {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .ft-recipe-hero {
+    padding: 16px;
+  }
+  .ft-recipe-title {
+    font-size: 20px;
+  }
+  .ft-recipe-hero-right {
+    height: 180px;
+  }
+  .ft-recipe-section {
+    padding: 16px;
   }
   .ft-recipe-sticky-bar {
     flex-direction: column;
     align-items: stretch;
+    padding: 12px 16px;
+    gap: 10px;
   }
   .ft-bulk-add-btn {
     width: 100%;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  .storefront-search-bar-strip {
+    padding: 10px 0;
+  }
+  .storefront-search-bar-inner {
+    gap: 8px;
+  }
+  .storefront-search-wrap {
+    flex: 1 1 100%;
+  }
+  .storefront-search-input {
+    height: 40px;
+    font-size: 13.5px;
+  }
+  .storefront-eta-badge {
+    font-size: 11.5px;
+    padding: 5px 10px;
+  }
+  .dept-sticky-sidebar {
+    top: 56px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  }
+  .dept-sidebar-list {
+    -webkit-overflow-scrolling: touch;
+  }
+  .shoppable-recipes-section {
+    padding: 14px;
+    gap: 14px;
+  }
+  .recipes-main-heading {
+    font-size: 19px;
+  }
+  .recipes-carousel-track {
+    grid-auto-columns: minmax(195px, 215px);
+    gap: 10px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .recipe-card-img-wrap {
+    height: 130px;
+  }
+  .department-title {
+    font-size: 17px;
+  }
+  .blinkit-add-btn,
+  .blinkit-qty-stepper {
+    min-height: 36px;
+  }
+  .ft-ing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .ft-ing-img-wrap {
+    height: 92px;
+  }
+  .ft-ing-stepper {
+    height: 34px;
+  }
+  .ft-ing-qty-btn {
+    width: 30px;
+    height: 30px;
   }
 }
 
