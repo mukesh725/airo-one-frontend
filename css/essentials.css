@@ -14,9 +14,15 @@
   --dept-bg: #f7f9f8;
 }
 
+html {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
 .essentials-standalone-body,
 .pharmacy-page-body {
   background-color: var(--dept-bg);
+  max-width: 100%;
   overflow-x: clip;
 }
 
@@ -196,17 +202,22 @@
 
 @media (max-width: 900px) {
   .storefront-shell {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 14px;
     padding-top: 14px;
+    width: 100%;
+    max-width: 100%;
   }
 
   .dept-sticky-sidebar {
     position: sticky;
-    top: 64px;
+    top: 56px;
     z-index: 35;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     max-height: none;
-    overflow-y: visible;
+    overflow: hidden;
     padding: 10px 12px;
     border-radius: 12px;
   }
@@ -217,7 +228,11 @@
 
   .dept-sidebar-list {
     flex-direction: row;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
     gap: 6px;
   }
@@ -243,6 +258,7 @@
 /* Main Storefront Departments Container */
 .storefront-departments-main {
   min-width: 0;
+  max-width: 100%;
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -291,6 +307,9 @@
   border: 1px solid var(--dept-border);
   border-radius: 16px;
   padding: 20px;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .department-header {
@@ -647,6 +666,9 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .recipes-hyd-pill {
