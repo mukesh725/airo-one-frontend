@@ -223,7 +223,12 @@ html {
   }
 
   .dept-sidebar-heading {
-    display: none;
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #374151;
+    margin: 0 0 8px;
+    padding: 0 2px;
   }
 
   .dept-sidebar-list {
