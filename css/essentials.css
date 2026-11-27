@@ -200,6 +200,10 @@ html {
   font-weight: 500;
 }
 
+.dept-mobile-dropdown-toggle {
+  display: none;
+}
+
 @media (max-width: 900px) {
   .storefront-shell {
     grid-template-columns: minmax(0, 1fr);
@@ -218,45 +222,74 @@ html {
     min-width: 0;
     max-height: none;
     overflow: hidden;
-    padding: 10px 12px;
+    padding: 8px 12px;
     border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  }
+
+  .dept-mobile-dropdown-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    padding: 6px 4px;
+    border: none;
+    background: transparent;
+    color: #111827;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+  }
+
+  .dept-mobile-toggle-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .dept-mobile-chevron {
+    font-size: 14px;
+    transition: transform 0.18s ease;
+    flex-shrink: 0;
+  }
+
+  .dept-sticky-sidebar.is-open .dept-mobile-chevron {
+    transform: rotate(180deg);
   }
 
   .dept-sidebar-heading {
-    display: block;
-    font-size: 13px;
-    font-weight: 700;
-    color: #374151;
-    margin: 0 0 8px;
-    padding: 0 2px;
+    display: none;
   }
 
   .dept-sidebar-list {
-    flex-direction: row;
+    display: none;
+    flex-direction: column;
     width: 100%;
     max-width: 100%;
     min-width: 0;
-    overflow-x: auto;
+    max-height: 55vh;
+    overflow-y: auto;
     -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-    gap: 6px;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid var(--dept-border);
+    gap: 2px;
   }
 
-  .dept-sidebar-list::-webkit-scrollbar {
-    display: none;
+  .dept-sticky-sidebar.is-open .dept-sidebar-list {
+    display: flex;
   }
 
   .dept-sidebar-btn {
-    width: auto;
-    flex: 0 0 auto;
-    white-space: nowrap;
-    padding: 7px 12px;
-    font-size: 13px;
-    border: 1px solid var(--dept-border);
+    width: 100%;
+    padding: 10px 10px;
+    font-size: 14px;
   }
 
   .dept-sidebar-count {
-    display: none;
+    display: inline;
   }
 }
 

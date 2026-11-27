@@ -18,7 +18,7 @@
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/essentials.css?v=12">
+  <link rel="stylesheet" href="css/essentials.css?v=13">
 </head>
 <body class="essentials-standalone-body">
 
@@ -167,7 +167,11 @@
 
     <!-- Storefront Shell: Sticky Left Departments Sidebar + Right Department Shelves -->
     <div class="nav-container storefront-shell">
-      <aside class="dept-sticky-sidebar" aria-label="Departments">
+      <aside class="dept-sticky-sidebar" id="essentialsDeptSidebar" aria-label="Departments">
+        <button type="button" class="dept-mobile-dropdown-toggle" id="deptMobileToggleBtn" aria-expanded="false" aria-controls="deptSidebarList">
+          <span class="dept-mobile-toggle-label">Departments: <strong id="deptMobileActiveLabel">All Departments</strong></span>
+          <span class="dept-mobile-chevron" aria-hidden="true">▾</span>
+        </button>
         <h2 class="dept-sidebar-heading">Departments</h2>
         <ul class="dept-sidebar-list" id="deptSidebarList"></ul>
       </aside>
@@ -378,7 +382,7 @@
 
   <!-- Application Logic -->
   <script src="js/app.js"></script>
-  <script src="js/essentials.js?v=4"></script>
-  <script src="js/recipes.js?v=3"></script>
+  <script src="js/essentials.js?v=5"></script>
+  <script src="js/recipes.js?v=4"></script>
 </body>
 </html>

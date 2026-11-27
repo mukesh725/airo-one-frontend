@@ -1611,6 +1611,9 @@ const BLINKIT_DEPARTMENTS = [
 
 (function initEssentialsStorefront() {
   const sidebarList = document.getElementById('deptSidebarList');
+  const sidebarAside = document.getElementById('essentialsDeptSidebar');
+  const mobileToggleBtn = document.getElementById('deptMobileToggleBtn');
+  const mobileActiveLabel = document.getElementById('deptMobileActiveLabel');
   const mainContainer = document.getElementById('storefrontDepartmentsMain');
   const searchInput = document.getElementById('essentialsHeroSearch');
   const searchClear = document.getElementById('essentialsSearchClear');
@@ -1633,8 +1636,36 @@ const BLINKIT_DEPARTMENTS = [
     return found ? found.quantity : 0;
   }
 
+  function closeMobileDropdown() {
+    if (sidebarAside) sidebarAside.classList.remove('is-open');
+    if (mobileToggleBtn) mobileToggleBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  if (mobileToggleBtn && sidebarAside) {
+    mobileToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = !sidebarAside.classList.contains('is-open');
+      sidebarAside.classList.toggle('is-open', willOpen);
+      mobileToggleBtn.setAttribute('aria-expanded', String(willOpen));
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!sidebarAside.contains(e.target)) {
+        closeMobileDropdown();
+      }
+    });
+  }
+
   function updateSidebarActiveState(deptId) {
     highlightedSidebarId = deptId;
+    if (mobileActiveLabel) {
+      if (deptId === 'all') {
+        mobileActiveLabel.textContent = 'All Departments';
+      } else {
+        const d = BLINKIT_DEPARTMENTS.find(item => item.id === deptId);
+        if (d) mobileActiveLabel.textContent = d.name;
+      }
+    }
     if (!sidebarList) return;
     sidebarList.querySelectorAll('.dept-sidebar-btn').forEach(btn => {
       btn.classList.toggle('active', btn.getAttribute('data-dept') === deptId);
@@ -1666,6 +1697,7 @@ const BLINKIT_DEPARTMENTS = [
     sidebarList.querySelectorAll('.dept-sidebar-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         const deptId = btn.getAttribute('data-dept');
+        closeMobileDropdown();
         if (deptId === 'all') {
           selectDepartment('all');
           window.scrollTo({ top: 0, behavior: 'smooth' });

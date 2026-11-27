@@ -164,6 +164,9 @@ const PHARMACY_DEPARTMENTS = [
 
 (function initPharmacyStorefront() {
   const sidebarList = document.getElementById('pharmacySidebarList');
+  const sidebarAside = document.getElementById('pharmacyDeptSidebar');
+  const mobileToggleBtn = document.getElementById('pharmacyMobileToggleBtn');
+  const mobileActiveLabel = document.getElementById('pharmacyMobileActiveLabel');
   const mainContainer = document.getElementById('pharmacyDepartmentsMain');
   const searchInput = document.getElementById('pharmacyHeroSearch');
   const searchClear = document.getElementById('pharmacySearchClear');
@@ -186,8 +189,36 @@ const PHARMACY_DEPARTMENTS = [
     return found ? found.quantity : 0;
   }
 
+  function closeMobileDropdown() {
+    if (sidebarAside) sidebarAside.classList.remove('is-open');
+    if (mobileToggleBtn) mobileToggleBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  if (mobileToggleBtn && sidebarAside) {
+    mobileToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = !sidebarAside.classList.contains('is-open');
+      sidebarAside.classList.toggle('is-open', willOpen);
+      mobileToggleBtn.setAttribute('aria-expanded', String(willOpen));
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!sidebarAside.contains(e.target)) {
+        closeMobileDropdown();
+      }
+    });
+  }
+
   function updateSidebarActiveState(deptId) {
     highlightedSidebarId = deptId;
+    if (mobileActiveLabel) {
+      if (deptId === 'all') {
+        mobileActiveLabel.textContent = 'All Specialties';
+      } else {
+        const d = PHARMACY_DEPARTMENTS.find(item => item.id === deptId);
+        if (d) mobileActiveLabel.textContent = d.name;
+      }
+    }
     if (!sidebarList) return;
     sidebarList.querySelectorAll('.dept-sidebar-btn').forEach(btn => {
       btn.classList.toggle('active', btn.getAttribute('data-dept') === deptId);
@@ -219,6 +250,7 @@ const PHARMACY_DEPARTMENTS = [
     sidebarList.querySelectorAll('.dept-sidebar-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         const deptId = btn.getAttribute('data-dept');
+        closeMobileDropdown();
         if (deptId === 'all') {
           selectDepartment('all');
           window.scrollTo({ top: 0, behavior: 'smooth' });

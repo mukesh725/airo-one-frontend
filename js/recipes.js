@@ -233,7 +233,13 @@ const HYDERABAD_RECIPE_CATEGORIES = [
     sidebarList.insertBefore(li, sidebarList.firstChild);
 
     li.querySelector('button').addEventListener('click', () => {
-      const y = recipesMount.getBoundingClientRect().top + window.pageYOffset - 92;
+      const aside = document.getElementById('essentialsDeptSidebar');
+      const toggleBtn = document.getElementById('deptMobileToggleBtn');
+      const activeLbl = document.getElementById('deptMobileActiveLabel');
+      if (aside) aside.classList.remove('is-open');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
+      if (activeLbl) activeLbl.textContent = 'Protein Recipes';
+      const y = recipesMount.getBoundingClientRect().top + window.pageYOffset - 120;
       window.scrollTo({ top: y, behavior: 'smooth' });
     });
   }
